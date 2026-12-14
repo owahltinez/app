@@ -22,7 +22,7 @@ import urllib.request
 import click
 
 DRINKS = Path("web/barmenu/recipes/drinks")
-API = "https://ezhealth.wtz.app/api"
+API = "https://health.w1k.co/api"
 
 # Densities in g/ml, needed because recipes pour millilitres and most catalog
 # foods state grams. Spirits are lighter than water; syrups and juices heavier.
