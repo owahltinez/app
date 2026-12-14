@@ -1,13 +1,19 @@
 {
-    "hosting": {
-        "site": "w1kapp",
-        "public": "./dist/web",
-        "redirects": [
-            {
-                "source": "/mc",
-                "destination": "https://mrchromebox.tech/firmware-util.sh",
-                "type": 302
-            }
-        ]
-    }
+    "hosting": [
+        {
+            "site": "w1kapp",
+            "public": "./dist/web",
+            "redirects": [
+                {
+                    "source": "/mc",
+                    "destination": "https://mrchromebox.tech/firmware-util.sh",
+                    "type": 302
+                }
+            ]
+        },
+        {
+            "site": "w1k-co",
+            "public": "./w1k"
+        }
+    ]
 }
